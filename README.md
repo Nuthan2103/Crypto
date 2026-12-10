@@ -1,1 +1,1 @@
-# Cryto
+# Crypto
